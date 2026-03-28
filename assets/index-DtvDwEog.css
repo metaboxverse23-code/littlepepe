@@ -1,0 +1,3525 @@
+@import "https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap";
+@import "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap";
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.fadeinout {
+  animation: fadeinout 1.1s infinite;
+}
+@keyframes fadeinout {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.9;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+root {
+  --w3m-color-mix: #fff;
+  --w3m-accent: hsla(230, 100%, 67%, 1);
+  --w3m-default: #fff;
+  --wui-color-modal-bg-base: #121313;
+  --wui-color-accent-base-100: var(--w3m-accent);
+  --wui-color-blueberry-100: hsla(230, 100%, 67%, 1);
+  --wui-color-blueberry-090: hsla(231, 76%, 61%, 1);
+  --wui-color-blueberry-080: hsla(230, 59%, 55%, 1);
+  --wui-color-blueberry-050: hsla(231, 100%, 70%, 0.1);
+  --wui-color-fg-100: #e4e7e7;
+  --wui-color-fg-125: #d0d5d5;
+  --wui-color-fg-150: #a8b1b1;
+  --wui-color-fg-175: #a8b0b0;
+  --wui-color-fg-200: #949e9e;
+  --wui-color-fg-225: #868f8f;
+  --wui-color-fg-250: #788080;
+  --wui-color-fg-275: #788181;
+  --wui-color-fg-300: #6e7777;
+  --wui-color-fg-325: #9a9a9a;
+  --wui-color-fg-350: #363636;
+  --wui-color-bg-100: #141414;
+  --wui-color-bg-125: #191a1a;
+  --wui-color-bg-150: #1e1f1f;
+  --wui-color-bg-175: #222525;
+  --wui-color-bg-200: #272a2a;
+  --wui-color-bg-225: #2c3030;
+  --wui-color-bg-250: #313535;
+  --wui-color-bg-275: #363b3b;
+  --wui-color-bg-300: #3b4040;
+  --wui-color-bg-325: #252525;
+  --wui-color-bg-350: #ffffff;
+  --wui-color-success-base-100: #26d962;
+  --wui-color-success-base-125: #30a46b;
+  --wui-color-warning-base-100: #f3a13f;
+  --wui-color-error-base-100: #f25a67;
+  --wui-color-error-base-125: #df4a34;
+  --wui-color-blue-base-100: rgba(102, 125, 255, 1);
+  --wui-color-blue-base-90: rgba(102, 125, 255, 0.9);
+  --wui-color-success-glass-001: rgba(38, 217, 98, 0.01);
+  --wui-color-success-glass-002: rgba(38, 217, 98, 0.02);
+  --wui-color-success-glass-005: rgba(38, 217, 98, 0.05);
+  --wui-color-success-glass-010: rgba(38, 217, 98, 0.1);
+  --wui-color-success-glass-015: rgba(38, 217, 98, 0.15);
+  --wui-color-success-glass-020: rgba(38, 217, 98, 0.2);
+  --wui-color-success-glass-025: rgba(38, 217, 98, 0.25);
+  --wui-color-success-glass-030: rgba(38, 217, 98, 0.3);
+  --wui-color-success-glass-060: rgba(38, 217, 98, 0.6);
+  --wui-color-success-glass-080: rgba(38, 217, 98, 0.8);
+  --wui-color-success-glass-reown-020: rgba(48, 164, 107, 0.2);
+  --wui-color-warning-glass-reown-020: rgba(243, 161, 63, 0.2);
+}
+
+@media (min-width: 0px) {
+  .css-10kj5gz {
+    height: 100%;
+  }
+}
+
+.css-10kj5gz {
+  background-image: url(/assets/herobg-C9P7QZ-w.png);
+  background-size: cover;
+  background-position: center center;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.css-7j4cge {
+  width: 100%;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background: transparent;
+}
+
+.css-1cmizrj {
+  width: 100%;
+  margin-left: auto;
+  box-sizing: border-box;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+.css-1hz2nbz {
+    display: flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    align-items: center;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+.css-1mb0azi {
+    width: 270px;
+}
+
+.css-1mucns2 {
+    display: flex;
+    -webkit-box-pack: end;
+    justify-content: end;
+    -webkit-box-align: center;
+    align-items: center;
+}
+
+.css-auoq4t {
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    position: relative;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    background-color: transparent;
+    outline: 0px;
+    border: 0px;
+    margin: 0px;
+    cursor: pointer;
+    user-select: none;
+    vertical-align: middle;
+    appearance: none;
+    text-decoration: none;
+    text-align: center;
+    flex: 0 0 auto;
+    font-size: 1.5rem;
+    padding: 8px;
+    border-radius: 50%;
+    color: rgba(0, 0, 0, 0.54);
+    transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    --IconButton-hoverBg: rgba(0, 0, 0, 0.04);
+}
+
+.css-q7mezt {
+    user-select: none;
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    flex-shrink: 0;
+    transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    fill: currentcolor;
+    font-size: 1.5rem;
+}
+
+.rfm-marquee-container {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    width: var(--width);
+    transform: var(--transform);
+}
+
+.rfm-marquee {
+    flex: 0 0 auto;
+    min-width: var(--min-width);
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    animation: scroll var(--duration) linear var(--delay) var(--iteration-count);
+    animation-play-state: var(--play);
+    animation-delay: var(--delay);
+    animation-direction: var(--direction);
+}
+
+.rfm-initial-child-container {
+    flex: 0 0 auto;
+    display: flex;
+    min-width: auto;
+    flex-direction: row;
+    align-items: center;
+}
+
+.rfm-child {
+    transform: var(--transform);
+}
+
+.css-9ro93w {
+    margin: 0px;
+    line-height: 1.5;
+    letter-spacing: 0.00938em;
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    font-family: "Sour Gummy";
+    font-size: 15px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+.rfm-marquee {
+    flex: 0 0 auto;
+    min-width: var(--min-width);
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    animation: scroll var(--duration) linear var(--delay) var(--iteration-count);
+    animation-play-state: var(--play);
+    animation-delay: var(--delay);
+    animation-direction: var(--direction);
+}
+
+.rfm-child {
+    transform: var(--transform);
+}
+
+.css-9ro93w {
+    margin: 0px;
+    line-height: 1.5;
+    letter-spacing: 0.00938em;
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    font-family: "Sour Gummy";
+    font-size: 15px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.css-1cmizrj {
+    width: 100%;
+    margin-left: auto;
+    box-sizing: border-box;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.css-1c21jrc {
+    padding-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.css-1w3ban1 {
+    --Grid-columns: 12;
+    --Grid-columnSpacing: 40px;
+    --Grid-rowSpacing: 40px;
+    flex-flow: wrap;
+    min-width: 0px;
+    box-sizing: border-box;
+    display: flex;
+    gap: var(--Grid-rowSpacing) var(--Grid-columnSpacing);
+    margin-top: 40px;
+}
+
+.css-m1nuao {
+    margin: 0px;
+    letter-spacing: 0.00938em;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    line-height: 32px;
+    font-weight: 900;
+    font-family: "Sour Gummy";
+    text-transform: uppercase;
+    text-align:center;
+}
+.css-o7lx85 {
+    margin: 16px 0px;
+    letter-spacing: 0.00938em;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 900;
+    font-family: "Sour Gummy";
+    text-align: center;
+}
+
+.css-17mh3gr {
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.css-1mkgcuv {
+    user-select: none;
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    flex-shrink: 0;
+    transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    fill: currentcolor;
+    color: rgb(0, 0, 0);
+    font-size: 45px;
+}
+.css-191h2pl {
+    user-select: none;
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    flex-shrink: 0;
+    transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    fill: currentcolor;
+    color: rgb(0, 0, 0);
+    font-size: 40px;
+}
+
+.css-1ivcgm {
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    gap: 24px;
+}
+
+.css-ixqmew {
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    position: relative;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    outline: 0px;
+    margin: 0px;
+    cursor: pointer;
+    user-select: none;
+    vertical-align: middle;
+    appearance: none;
+    text-decoration: none;
+    line-height: 1.75;
+    letter-spacing: 0.02857em;
+    text-transform: uppercase;
+    min-width: 64px;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    padding: 6px 24px;
+    --variant-textColor: #1976d2;
+    --variant-outlinedColor: #1976d2;
+    --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+    --variant-containedColor: #fff;
+    --variant-containedBg: #1976d2;
+    color: rgb(0, 0, 0);
+    background: rgb(248, 113, 19);
+    box-shadow: rgba(0, 0, 0, 0.25) 0px -4px 0px inset, rgb(0, 0, 0) 0px 3px 0px;
+    height: 58px;
+    font-size: 22px;
+    font-family: "Sour Gummy";
+    font-weight: 700;
+    border-radius: 10px;
+    width: fit-content;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.css-96nbn2 {
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    position: relative;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    outline: 0px;
+    margin: 0px;
+    cursor: pointer;
+    user-select: none;
+    vertical-align: middle;
+    appearance: none;
+    text-decoration: none;
+    line-height: 1.75;
+    letter-spacing: 0.02857em;
+    text-transform: uppercase;
+    min-width: 64px;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    padding: 6px 24px;
+    --variant-textColor: #1976d2;
+    --variant-outlinedColor: #1976d2;
+    --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+    --variant-containedColor: #fff;
+    --variant-containedBg: #1976d2;
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+    box-shadow: rgba(0, 0, 0, 0.25) 0px -4px 0px inset, rgb(0, 0, 0) 0px 3px 0px;
+    height: 58px;
+    font-size: 22px;
+    font-weight: 700;
+    font-family: "Sour Gummy";
+    border-radius: 10px;
+    width: fit-content;
+    border: 2px solid rgb(0, 0, 0);
+}
+.css-tnatjl {
+-webkit-box-flex: 0;
+flex-grow: 0;
+flex-basis: auto;
+width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+min-width: 0px;
+box-sizing: border-box;
+}
+
+.css-1w3ban1 > * {
+    --Grid-parent-rowSpacing: 40px;
+}
+
+.css-1w3ban1 > * {
+    --Grid-parent-columnSpacing: 40px;
+}
+
+.css-1w3ban1 > * {
+    --Grid-parent-columns: 12;
+}
+
+.css-1b47j8z {
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    margin: auto;
+    box-shadow: rgb(0, 0, 0) 2px 5px;
+}
+
+.css-19midj6 {
+    padding: 16px;
+}
+.css-fyj7jh {
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    margin-top: -8px;
+}
+
+.css-6gs9hh {
+    width: 70%;
+}
+
+.css-69i1ev {
+    display: flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    align-items: center;
+}
+
+.css-780gva {
+    margin: 0px;
+    letter-spacing: 0.00938em;
+    line-height: 20px;
+    font-size: 20px;
+    font-family: "Sour Gummy";
+    font-weight: 900;
+}
+
+.css-vbio9e {
+    background-color: rgb(244, 235, 130);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 12px;
+    padding: 5px 12px;
+    width: 100px;
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    height: 35px;
+    -webkit-box-align: center;
+    align-items: center;
+    font-weight: 900;
+    font-size: 20px;
+    box-shadow: rgb(0, 108, 40) 2px 3px;
+    font-family: "Sour Gummy";
+}
+
+.css-kl1xo3 {
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.css-1trftio {
+    margin-bottom: 8px;
+    background-color: rgb(255, 204, 188);
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 12px;
+    padding: 5px 20px;
+    height: 35px;
+    transform: rotate(-5deg);
+    box-shadow: rgb(0, 0, 0) 2px 3px;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    font-family: "Sour Gummy";
+    font-size: 17px;
+    font-weight: 900;
+}
+
+.css-1ebprri {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.css-eqjqbu {
+    margin: 0px;
+    letter-spacing: 0.00938em;
+    text-align: center;
+    font-size: 18px;
+    line-height: 18px;
+    font-family: "Sour Gummy";
+    font-weight: 900;
+}
+
+.css-m0hcr4 {
+    margin: 8px 0px 0px;
+    letter-spacing: 0.00938em;
+    text-align: center;
+    font-size: 18px;
+    line-height: 18px;
+    font-family: "Sour Gummy";
+    font-weight: 900;
+}
+
+@media (min-width: 0px) {
+  
+        .css-xxi500 {
+            height: 20px;
+        }
+    }
+
+    .css-xxi500 {
+        display: flex;
+        flex-direction: column;
+        margin-top: 4px;
+        width: 100%;
+        background: rgb(255, 255, 255);
+        border-radius: 20px;
+        overflow: hidden;
+        border: 1px solid rgb(0, 0, 0);
+    }
+
+    .css-1a3xayf {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        -webkit-box-align: start;
+        align-items: start;
+        -webkit-box-pack: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .css-3nzrm6 {
+        position: absolute;
+        left: 0px;
+        top: 0px;
+        bottom: 0px;
+        width: 98.2304%;
+        background-color: rgb(244, 235, 130);
+        border-radius: 26px;
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+        z-index: 0;
+    }
+
+    .css-dmbwxc {
+        position: absolute;
+        top: 1px;
+        left: 45%;
+        color: rgb(0, 0, 0);
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .css-1fq2gur {
+        border-radius: 4px;
+        width: 100%;
+        margin-top: 24px;
+        display: flex;
+        gap: 8px;
+    }
+
+    .css-1tn8gcq.Mui-selected {
+        box-shadow: rgb(0, 0, 0) 1px 3px;
+        border: 1px solid rgb(0, 0, 0) !important;
+    }
+
+    .css-1tn8gcq.Mui-selected {
+        color: rgba(0, 0, 0, 0.87);
+        background-color: rgba(0, 0, 0, 0.08);
+    }
+
+    .css-1tn8gcq {
+        display: inline-flex;
+        -webkit-box-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        justify-content: center;
+        position: relative;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        outline: 0px;
+        cursor: pointer;
+        user-select: none;
+        vertical-align: middle;
+        appearance: none;
+        text-decoration: none;
+        font-family: Roboto, Helvetica, Arial, sans-serif;
+        font-size: 0.875rem;
+        line-height: 1.75;
+        letter-spacing: 0.02857em;
+        text-transform: uppercase;
+        width: 100%;
+        flex: 1 1 0%;
+        font-weight: bold;
+        margin: 4px;
+        padding: 10px 0px;
+        background-color: rgb(238, 240, 244);
+        border: none;
+        color: rgb(0, 0, 0);
+        border-radius: 8px !important;
+    }
+    .css-105fz4b {
+        margin-right: 8px;
+        width: 25px;
+    }
+
+    .css-1tn8gcq {
+        display: inline-flex;
+        -webkit-box-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        justify-content: center;
+        position: relative;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        outline: 0px;
+        cursor: pointer;
+        user-select: none;
+        vertical-align: middle;
+        appearance: none;
+        text-decoration: none;
+        font-family: Roboto, Helvetica, Arial, sans-serif;
+        font-size: 0.875rem;
+        line-height: 1.75;
+        letter-spacing: 0.02857em;
+        text-transform: uppercase;
+        width: 100%;
+        flex: 1 1 0%;
+        font-weight: bold;
+        margin: 4px;
+        padding: 10px 0px;
+        background-color: rgb(238, 240, 244);
+        border: none;
+        color: rgb(0, 0, 0);
+        border-radius: 8px !important;
+    }
+
+    .css-105fz4b {
+        margin-right: 8px;
+        width: 25px;
+    }
+
+    .css-1tn8gcq {
+        display: inline-flex;
+        -webkit-box-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        justify-content: center;
+        position: relative;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        outline: 0px;
+        cursor: pointer;
+        user-select: none;
+        vertical-align: middle;
+        appearance: none;
+        text-decoration: none;
+        font-family: Roboto, Helvetica, Arial, sans-serif;
+        font-size: 0.875rem;
+        line-height: 1.75;
+        letter-spacing: 0.02857em;
+        text-transform: uppercase;
+        width: 100%;
+        flex: 1 1 0%;
+        font-weight: bold;
+        margin: 4px;
+        padding: 10px 0px;
+        background-color: rgb(238, 240, 244);
+        border: none;
+        color: rgb(0, 0, 0);
+        border-radius: 8px !important;
+    }
+
+    .css-i4693q {
+        user-select: none;
+        width: 1em;
+        height: 1em;
+        display: inline-block;
+        flex-shrink: 0;
+        transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        fill: currentcolor;
+        font-size: 1.5rem;
+            margin-right: 8px;}
+
+     .css-598bmf {
+                display: flex;
+                flex-direction: column;
+                gap: 0px;
+                margin-top: 24px;
+            }
+.css-1vbfw84 {
+    display: inline-flex;
+    flex-direction: column;
+    position: relative;
+    min-width: 0px;
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    vertical-align: top;
+    width: 100%;
+}
+
+.css-1kmkvia {
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.4375em;
+    letter-spacing: 0.00938em;
+    color: rgba(0, 0, 0, 0.87);
+    box-sizing: border-box;
+    cursor: text;
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    border-radius: 4px;
+    padding-right:14px;
+}
+
+.css-qwdxx6 {
+    font: inherit;
+    letter-spacing: inherit;
+    color: currentcolor;
+    border: 0px;
+    box-sizing: content-box;
+    background: none;
+    height: 1.4375em;
+    margin: 0px;
+    -webkit-tap-highlight-color: transparent;
+    display: block;
+    min-width: 0px;
+    width: 100%;
+    animation-name: mui-auto-fill-cancel;
+    animation-duration: 10ms;
+    padding: 16.5px 0px 16.5px 14px;
+}
+
+.css-1dnaxzp {
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.css-iyey26 {
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    position: relative;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    outline: 0px;
+    margin: 0px;
+    cursor: pointer;
+    user-select: none;
+    vertical-align: middle;
+    appearance: none;
+    text-decoration: none;
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.75;
+    letter-spacing: 0.02857em;
+    text-transform: uppercase;
+    min-width: 64px;
+    border: 0px;
+    border-radius: 4px;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    padding: 6px 8px;
+    color: var(--variant-textColor);
+    background-color: var(--variant-textBg);
+    --variant-textColor: #1976d2;
+    --variant-outlinedColor: #1976d2;
+    --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+    --variant-containedColor: #fff;
+    --variant-containedBg: #1976d2;
+}
+
+.css-12mgemd {
+    width: 25px;
+}
+
+.css-5v2ak0 {
+    text-align: left;
+    position: absolute;
+    inset: -5px 0px 0px;
+    margin: 0px;
+    padding: 0px 8px;
+    pointer-events: none;
+    border-radius: inherit;
+    border-style: solid;
+    border-width: 1px;
+    overflow: hidden;
+    min-width: 0%;
+    border-color: rgba(0, 0, 0, 0.23);
+}
+
+.css-w4cd9x {
+    float: unset;
+    width: auto;
+    overflow: hidden;
+    padding: 0px;
+    line-height: 11px;
+    transition: width 150ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+}
+
+.css-ghwvnd {
+    display: inline-flex;
+    flex-direction: column;
+    position: relative;
+    min-width: 0px;
+    padding: 0px;
+    margin: 16px 0px 0px;
+    border: 0px;
+    vertical-align: top;
+    width: 100%;
+}
+
+.css-1kmkvia {
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.4375em;
+    letter-spacing: 0.00938em;
+    color: rgba(0, 0, 0, 0.87);
+    box-sizing: border-box;
+    cursor: text;
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    border-radius: 4px;
+    padding-right: 14px;
+}
+
+.css-qwdxx6 {
+    font: inherit;
+    letter-spacing: inherit;
+    color: currentcolor;
+    border: 0px;
+    box-sizing: content-box;
+    background: none;
+    height: 1.4375em;
+    margin: 0px;
+    -webkit-tap-highlight-color: transparent;
+    display: block;
+    min-width: 0px;
+    width: 100%;
+    animation-name: mui-auto-fill-cancel;
+    animation-duration: 10ms;
+    padding: 16.5px 0px 16.5px 14px;
+}
+
+.css-34k09d {
+    width: 30px;
+}
+
+.css-5v2ak0 {
+    text-align: left;
+    position: absolute;
+    inset: -5px 0px 0px;
+    margin: 0px;
+    padding: 0px 8px;
+    pointer-events: none;
+    border-radius: inherit;
+    border-style: solid;
+    border-width: 1px;
+    overflow: hidden;
+    min-width: 0%;
+    border-color: rgba(0, 0, 0, 0.23);}
+
+    .css-w4cd9x {
+        float: unset;
+        width: auto;
+        overflow: hidden;
+        padding: 0px;
+        line-height: 11px;
+        transition: width 150ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+    }
+
+    .css-1gs3kn1 {
+        display: inline-flex;
+        -webkit-box-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        justify-content: center;
+        position: relative;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        outline: 0px;
+        margin: 24px 0px 0px;
+        cursor: pointer;
+        user-select: none;
+        vertical-align: middle;
+        appearance: none;
+        text-decoration: none;
+        line-height: 1.75;
+        letter-spacing: 0.02857em;
+        text-transform: uppercase;
+        min-width: 64px;
+        transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        padding: 6px 8px;
+        --variant-textColor: #1976d2;
+        --variant-outlinedColor: #1976d2;
+        --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+        --variant-containedColor: #fff;
+        --variant-containedBg: #1976d2;
+        color: rgb(0, 0, 0);
+        background: rgb(248, 113, 19);
+        box-shadow: rgba(0, 0, 0, 0.25) 0px -4px 0px inset, rgb(0, 0, 0) 0px 3px 0px;
+        height: 58px;
+        font-size: 22px;
+        font-family: "Sour Gummy";
+        font-weight: 700;
+        border-radius: 10px;
+        width: 100%;
+        border: 2px solid rgb(0, 0, 0);
+    }
+
+
+    .css-angmwx {
+        display: flex;
+        -webkit-box-pack: justify;
+        justify-content: space-between;
+        margin-top: 16px;
+        gap: 16px;
+    }
+
+    .css-w9k63b {
+        display: inline-flex;
+        -webkit-box-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        justify-content: center;
+        position: relative;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        outline: 0px;
+        margin: 0px;
+        cursor: pointer;
+        user-select: none;
+        vertical-align: middle;
+        appearance: none;
+        text-decoration: none;
+        line-height: 1.75;
+        letter-spacing: 0.02857em;
+        text-transform: uppercase;
+        min-width: 64px;
+        transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        padding: 6px 8px;
+        --variant-textColor: #1976d2;
+        --variant-outlinedColor: #1976d2;
+        --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+        --variant-containedColor: #fff;
+        --variant-containedBg: #1976d2;
+        color: rgb(0, 0, 0);
+        background: rgb(246, 158, 150);
+        height: 50px;
+        font-size: 13px;
+        font-family: Poppins;
+        font-weight: 700;
+        border-radius: 10px;
+        width: 100%;
+        border: 2px solid rgb(0, 0, 0);
+    }
+
+    .css-1ifdr7f {
+        margin-top: 40px;
+        width: 100%;
+    }
+
+    .css-1pwo582 {
+        margin: 0px;
+        line-height: 1.5;
+        letter-spacing: 0.00938em;
+        color: rgb(0, 0, 0);
+        font-family: "Sour Gummy";
+        font-weight: 900;
+        font-size: 32px;
+        text-align: center;
+        text-transform: uppercase;
+    }
+
+    .css-eycn4g {
+        padding-top: 16px;
+        padding-bottom: 16px;
+        background: rgb(0, 0, 0);
+    }
+
+    .rfm-marquee-container {
+        overflow-x: hidden;
+        display: flex;
+        flex-direction: row;
+        position: relative;
+        width: var(--width);
+        transform: var(--transform);
+    }
+
+    .rfm-marquee {
+        flex: 0 0 auto;
+        min-width: var(--min-width);
+        z-index: 1;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        animation: scroll var(--duration) linear var(--delay) var(--iteration-count);
+        animation-play-state: var(--play);
+        animation-delay: var(--delay);
+        animation-direction: var(--direction);
+    }
+
+    .rfm-initial-child-container {
+        flex: 0 0 auto;
+        display: flex;
+        min-width: auto;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .rfm-child {
+        transform: var(--transform);
+    }
+
+    .rfm-marquee {
+        flex: 0 0 auto;
+        min-width: var(--min-width);
+        z-index: 1;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        animation: scroll var(--duration) linear var(--delay) var(--iteration-count);
+        animation-play-state: var(--play);
+        animation-delay: var(--delay);
+        animation-direction: var(--direction);
+    }
+
+    .css-xxdsn8 {
+        background-image: url(/assets/aboutbg-CtVfcIDb.png);
+        background-size: cover;
+        background-position: center center;
+        height: 100%;
+        padding-bottom: 40px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .css-1cmizrj {
+        width: 100%;
+        margin-left: auto;
+        box-sizing: border-box;
+        margin-right: auto;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .css-1ifdr7f {
+        margin-top: 40px;
+        width: 100%;
+    }
+
+    .css-vtv0hl {
+        display: flex;
+        -webkit-box-pack: end;
+        justify-content: flex-end;
+        padding-left: 0px;
+        padding-right: 0px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .css-12edofw {
+        width: 100%;
+        margin-top: 40px;
+        background: 100% 100% / 100% 100% rgb(244, 235, 130);
+        height: 100%;
+        border-radius: 14px;
+    }
+
+    .css-18hdcg2 {
+        margin: 0px;
+        letter-spacing: 0.00938em;
+        padding-left: 16px;
+        padding-top: 16px;
+        color: rgb(0, 0, 0);
+        font-size: 40px;
+        line-height: 40px;
+        font-weight: 900;
+        font-family: "Sour Gummy";
+        text-transform: uppercase;
+        text-align: left;
+    }
+
+    .css-w3hx4v {
+        margin: 16px 0px 0px;
+        letter-spacing: 0.00938em;
+        color: rgb(0, 0, 0);
+        font-size: 24px;
+        line-height: 24px;
+        font-weight: 900;
+        font-family: "Sour Gummy";
+        text-align: left;
+        padding-left: 16px;
+        padding-right: 16px;}
+
+        .css-18to2eq {
+            margin: 16px 0px;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            line-height: 24px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+            text-align: left;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        .css-190aipj {
+            background-image: url(/assets/buybg-Ct3FzdEw.png);
+            background-size: cover;
+            background-position: center center;
+            height: 100%;
+            padding-bottom: 40px;
+        }
+
+        .css-1cmizrj {
+            width: 100%;
+            margin-left: auto;
+            box-sizing: border-box;
+            margin-right: auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        .css-1serysv {
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+
+        .css-gcvoc9 {
+            margin: 0px;
+            letter-spacing: 0.00938em;
+            padding-top: 40px;
+            color: rgb(0, 0, 0);
+            font-size: 40px;
+            line-height: 40px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .css-1w3ban1 {
+            --Grid-columns: 12;
+            --Grid-columnSpacing: 40px;
+            --Grid-rowSpacing: 40px;
+            flex-flow: wrap;
+            min-width: 0px;
+            box-sizing: border-box;
+            display: flex;
+            gap: var(--Grid-rowSpacing) var(--Grid-columnSpacing);
+            margin-top: 40px;
+        }
+        .css-20tnkx {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-11c7gu6 {
+            margin-top: 0px;
+            background: rgb(251, 197, 160);
+            width: 100%;
+            border-radius: 16px;
+            border: 2px solid rgb(0, 0, 0);
+            box-shadow: rgb(0, 0, 0) 3px 5px;
+        }
+
+        .css-19midj6 {
+            padding: 16px;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-mr791b {
+            margin: 16px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 26px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+        }
+
+        .css-pa6he2 {
+            margin: 0px;
+            font-weight: 400;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(82, 82, 82);
+            font-size: 18px;
+            font-family: Poppins;
+        }
+
+        .css-20tnkx {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-17dwk7 {
+            margin-top: 0px;
+            background: rgb(244, 235, 130);
+            width: 100%;
+            border-radius: 16px;
+            border: 2px solid rgb(0, 0, 0);
+            box-shadow: rgb(0, 0, 0) 3px 5px;
+        }
+
+        .css-19midj6 {
+            padding: 16px;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-mr791b {
+            margin: 16px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 26px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+        }
+
+        .css-pa6he2 {
+            margin: 0px;
+            font-weight: 400;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(82, 82, 82);
+            font-size: 18px;
+            font-family: Poppins;
+        }
+
+        .css-20tnkx {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-1hileui {
+            margin-top: 0px;
+            background: rgb(196, 153, 225);
+            width: 100%;
+            border-radius: 16px;
+            border: 2px solid rgb(0, 0, 0);
+            box-shadow: rgb(0, 0, 0) 3px 5px;
+        }
+
+        .css-mr791b {
+            margin: 16px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 26px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+        }
+
+        .css-pa6he2 {
+            margin: 0px;
+            font-weight: 400;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(82, 82, 82);
+            font-size: 18px;
+            font-family: Poppins;
+        }
+
+        .rfm-marquee-container {
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: row;
+            position: relative;
+            width: var(--width);
+            transform: var(--transform);
+        }
+
+        .rfm-marquee {
+            flex: 0 0 auto;
+            min-width: var(--min-width);
+            z-index: 1;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            animation: scroll var(--duration) linear var(--delay) var(--iteration-count);
+            animation-play-state: var(--play);
+            animation-delay: var(--delay);
+            animation-direction: var(--direction);
+        }
+
+        .rfm-initial-child-container {
+            flex: 0 0 auto;
+            display: flex;
+            min-width: auto;
+            flex-direction: row;
+            align-items: center;
+        }
+        .css-d61d0j {
+            margin: 0px 0px 0px 33.6px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-weight: 700;
+            font-family: "Sour Gummy";
+            font-size: 18px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+        }
+
+        .rfm-marquee {
+            flex: 0 0 auto;
+            min-width: var(--min-width);
+            z-index: 1;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            animation: scroll var(--duration) linear var(--delay) var(--iteration-count);
+            animation-play-state: var(--play);
+            animation-delay: var(--delay);
+            animation-direction: var(--direction);
+        }
+
+        .css-d61d0j {
+            margin: 0px 0px 0px 33.6px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-weight: 700;
+            font-family: "Sour Gummy";
+            font-size: 18px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+        }
+
+        .css-izr1hw {
+            position: relative;
+            overflow: hidden;
+            min-height: 100%;
+            background-color: rgb(0, 108, 40);
+        }
+
+        .css-6n7wrv {
+            position: absolute;
+            top: 0px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-18hxop {
+            position: absolute;
+            top: 70px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-fp6l5y {
+            position: absolute;
+            top: 140px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1p1mvl4 {
+            position: absolute;
+            top: 210px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1cyadc3 {
+            position: absolute;
+            top: 280px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1fw97m5 {
+            position: absolute;
+            top: 350px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-6au8dn {
+            position: absolute;
+            top: 420px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1kx6wuv {
+            position: absolute;
+            top: 490px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-4tcvxq {
+            position: absolute;
+            top: 560px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-17eacyn {
+            position: absolute;
+            top: 630px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-s5si11 {
+            position: absolute;
+            top: 700px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-2qkd1i {
+            position: absolute;
+            top: 770px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1bsypnq {
+            position: absolute;
+            top: 840px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-13ur83k {
+            position: absolute;
+            top: 910px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+        .css-1va11hr {
+            position: absolute;
+            top: 980px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-j0v2gb {
+            position: absolute;
+            top: 1050px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1s9f8n0 {
+            position: absolute;
+            top: 1120px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-1syrnar {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-ariwm7;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1x1uh0l {
+            position: absolute;
+            top: 1190px;
+            width: 200%;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 0;
+        }
+
+        .css-58kq3s {
+            display: inline-block;
+            animation: 300s linear 0s infinite normal none running animation-pk6i0b;
+        }
+
+        .css-u5pjip {
+            margin: 0px 16px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(242, 197, 59);
+            display: inline;
+            font-size: 3rem;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-1cmizrj {
+            width: 100%;
+            margin-left: auto;
+            box-sizing: border-box;
+            margin-right: auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        .css-1dvfphf {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            -webkit-box-align: center;
+            align-items: center;
+            gap: 32px;
+            padding-top: 64px;
+            padding-bottom: 64px;
+        }
+
+        .css-15f6wih {
+            color: rgba(0, 0, 0, 0.87);
+            transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            background-image: var(--Paper-overlay);
+            overflow: hidden;
+            width: 85%;
+            border-radius: 16px;
+            border: 2px solid rgb(0, 0, 0);
+            box-shadow: rgb(0, 0, 0) 3px 5px;
+            padding: 24px;
+            background-color: rgb(255, 241, 118);
+        }
+
+        .css-177xvbk {
+            --Grid-columns: 12;
+            --Grid-columnSpacing: 24px;
+            --Grid-rowSpacing: 24px;
+            flex-flow: wrap;
+            min-width: 0px;
+            box-sizing: border-box;
+            display: flex;
+            gap: var(--Grid-rowSpacing) var(--Grid-columnSpacing);
+        }
+
+
+        .css-tnatjl {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing:border-box;
+        }
+
+        .css-mr791b {
+            margin: 16px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 26px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+        }
+
+        .css-1cnyfpn {
+            margin: 16px 0px;
+            font-weight: 400;
+            letter-spacing: 0.00938em;
+            color: rgb(82, 82, 82);
+            font-size: 13px;
+            font-family: Poppins;
+            line-height: 24px;
+        }
+
+        .css-tnatjl {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-ducv57 {
+            width: 100%;
+            height: auto;
+        }
+
+        .css-1ed2zue {
+            color: rgba(0, 0, 0, 0.87);
+            transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            background-image: var(--Paper-overlay);
+            overflow: hidden;
+            width: 85%;
+            border-radius: 16px;
+            border: 2px solid rgb(0, 0, 0);
+            box-shadow: rgb(0, 0, 0) 3px 5px;
+            padding: 24px;
+            background-color: rgb(255, 204, 188);
+        }
+
+        .css-177xvbk {
+            --Grid-columns: 12;
+            --Grid-columnSpacing: 24px;
+            --Grid-rowSpacing: 24px;
+            flex-flow: wrap;
+            min-width: 0px;
+            box-sizing: border-box;
+            display: flex;
+            gap: var(--Grid-rowSpacing) var(--Grid-columnSpacing);
+        }
+
+
+        .css-tnatjl {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-mr791b {
+            margin: 16px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 26px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+        }
+        .css-1cnyfpn {
+            margin: 16px 0px;
+            font-weight: 400;
+            letter-spacing: 0.00938em;
+            color: rgb(82, 82, 82);
+            font-size: 13px;
+            font-family: Poppins;
+            line-height: 24px;
+        }
+
+        .css-tnatjl {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-2w9i92 {
+            color: rgba(0, 0, 0, 0.87);
+            transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            background-image: var(--Paper-overlay);
+            overflow: hidden;
+            width: 85%;
+            border-radius: 16px;
+            border: 2px solid rgb(0, 0, 0);
+            box-shadow: rgb(0, 0, 0) 3px 5px;
+            padding: 24px;
+            background-color: rgb(206, 147, 216);
+        }
+
+        .css-177xvbk {
+            --Grid-columns: 12;
+            --Grid-columnSpacing: 24px;
+            --Grid-rowSpacing: 24px;
+            flex-flow: wrap;
+            min-width: 0px;
+            box-sizing: border-box;
+            display: flex;
+            gap: var(--Grid-rowSpacing) var(--Grid-columnSpacing);
+        }
+
+        .css-tnatjl {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-mr791b {
+            margin: 16px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 26px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+        }
+
+        .css-1cnyfpn {
+            margin: 16px 0px;
+            font-weight: 400;
+            letter-spacing: 0.00938em;
+            color: rgb(82, 82, 82);
+            font-size: 13px;
+            font-family: Poppins;
+            line-height: 24px;
+        }
+
+        .css-tnatjl {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-ducv57 {
+            width: 100%;
+            height: auto;
+        }
+
+        .css-74dbyk {
+            background-image: url(/assets/tokenbg-CBoAsHyF.png);
+            background-size: cover;
+            background-position: center center;
+            height: 100%;
+            padding-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+       .css-148hrge {
+            width: 100px;
+            position: absolute;
+            z-index: 1;
+            top: 2%;
+            left: 2%;
+        }
+
+        .css-132lokf {
+            width: 100px;
+            position: absolute;
+            z-index: 1;
+            top: 2%;
+            right: 2%;
+        }
+
+        .css-1cmizrj {
+            width: 100%;
+            margin-left: auto;
+            box-sizing: border-box;
+            margin-right: auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+        
+        .css-tmulff {
+            padding-left: 0px;
+            padding-right: 0px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .css-gcvoc9 {
+            margin: 0px;
+            letter-spacing: 0.00938em;
+            padding-top: 40px;
+            color: rgb(0, 0, 0);
+            font-size: 40px;
+            line-height: 40px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .css-1luc4sw {
+            --Grid-columns: 12;
+            --Grid-columnSpacing: 24px;
+            --Grid-rowSpacing: 24px;
+            flex-flow: wrap;
+            min-width: 0px;
+            box-sizing: border-box;
+            gap: var(--Grid-rowSpacing) var(--Grid-columnSpacing);
+            margin-top: 40px;
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+        }
+
+        .css-q4x7ip {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-1kpw7sm {
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            align-items: center;
+            border: 1px solid rgb(0, 0, 0);
+            border-radius: 12px;
+            background-color: rgb(255, 255, 255);
+            margin: auto;
+            box-shadow: rgb(0, 0, 0) 2px 5px;
+            height: 40px;
+            font-size: 14px;
+            text-transform: uppercase;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-q4x7ip {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-1kpw7sm {
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            align-items: center;
+            border: 1px solid rgb(0, 0, 0);
+            border-radius: 12px;
+            background-color: rgb(255, 255, 255);
+            margin: auto;
+            box-shadow: rgb(0, 0, 0) 2px 5px;
+            height: 40px;
+            font-size: 14px;
+            text-transform: uppercase;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+        }
+
+        .css-19ynww8 {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-hju0kh {
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            align-items: center;
+            border: 1px solid rgb(0, 0, 0);
+            border-radius: 12px;
+            background-color: rgb(255, 255, 255);
+            margin: auto;
+            box-shadow: rgb(0, 0, 0) 2px 5px;
+            height: 50px;
+            font-size: 18px;
+            text-transform: uppercase;
+            font-family: "Sour Gummy";
+            font-weight: 900;
+            gap: 8px;
+        }
+
+        .css-oofez5 {
+            display: inline-flex;
+            -webkit-box-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            justify-content: center;
+            position: relative;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            background-color: transparent;
+            outline: 0px;
+            border: 0px;
+            margin: 0px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+            appearance: none;
+            text-decoration: none;
+            text-align: center;
+            flex: 0 0 auto;
+            border-radius: 50%;
+            color: rgba(0, 0, 0, 0.54);
+            transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            --IconButton-hoverBg: rgba(0, 0, 0, 0.04);
+            padding: 5px;
+            font-size: 1.125rem;
+        }
+
+        .css-1kdjc5o {
+            user-select: none;
+            width: 1em;
+            height: 1em;
+            display: inline-block;
+            flex-shrink: 0;
+            transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            fill: currentcolor;
+            font-size: 1.5rem;
+            color: rgb(0, 0, 0);
+        }
+
+        .css-13irfhi {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-13irfhi {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-13irfhi {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-13irfhi {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-13irfhi {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-13irfhi {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-13irfhi {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 6 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 6)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-16rrrso {
+            background-image: url(/assets/faqbg-X4aLXisi.png);
+            background-size: cover;
+            background-position: center center;
+            height: 100%;
+            padding-bottom: 40px;
+        }
+
+        .css-9wvnva {
+            width: 100%;
+            margin-left: auto;
+            box-sizing: border-box;
+            margin-right: auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        .css-gcvoc9 {
+            margin: 0px;
+            letter-spacing: 0.00938em;
+            padding-top: 40px;
+            color: rgb(0, 0, 0);
+            font-size: 40px;
+            line-height: 40px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .css-1ihm7c3 {
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            padding-top: 40px;
+        }
+
+        .css-1gov3tu {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            padding-bottom: 80px;
+        }
+
+        .css-8875ym {
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        .css-8875ym {
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        .css-wnfue5 {
+            all: unset;
+        }
+
+        .css-3pzm2w {
+            -webkit-box-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            justify-content: center;
+            position: relative;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            background-color: transparent;
+            outline: 0px;
+            border: 0px;
+            margin: 0px;
+            border-radius: 0px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+            appearance: none;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            width: 100%;
+            min-height: 48px;
+            padding: 0px 16px;
+            transition: min-height 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, background-color 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-1b8uc0m {
+            display: flex;
+            text-align: start;
+            -webkit-box-flex: 1;
+            flex-grow: 1;
+            margin: 12px 0px;
+            transition: margin 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+        .css-ucj3ef {
+            padding-left: 16px;
+            padding-right: 16px;
+            text-align: left;
+            font-size: 22px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+            color: rgb(0, 0, 0);
+            text-transform: uppercase;
+        }
+
+        .css-f8wb7g {
+            display: flex;
+            color: rgba(0, 0, 0, 0.54);
+            transform: rotate(0deg);
+            transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-2ku4ji {
+            border-radius: 50%;
+            height: 35px;
+            width: 35px;
+            background: rgb(242, 197, 59);
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            align-items: center;
+            border: 1px solid rgb(0, 0, 0);
+        }
+
+        .css-q7mezt {
+            user-select: none;
+            width: 1em;
+            height: 1em;
+            display: inline-block;
+            flex-shrink: 0;
+            transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            fill: currentcolor;
+            font-size: 1.5rem;
+        }
+
+        .css-abqyn {
+            height: 0px;
+            overflow: hidden;
+            transition: height 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            visibility: hidden;
+        }
+
+        .css-15830to {
+            display: flex;
+            width: 100%;
+        }
+
+        .css-9vd5ud {
+            width: 100%;
+        }
+
+        .css-l9xe8y {
+            padding: 8px 16px 16px;
+        }
+
+        .css-1aqp4vg {
+            padding-left: 16px;
+            padding-bottom: 24px;
+            font-size: 18px;
+            font-family: Poppins;
+            color: rgb(82, 82, 82);
+        }
+
+        .css-8875ym {
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        .css-wnfue5 {
+            all: unset;
+        }
+
+        .css-3pzm2w {
+            -webkit-box-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            justify-content: center;
+            position: relative;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            background-color: transparent;
+            outline: 0px;
+            border: 0px;
+            margin: 0px;
+            border-radius: 0px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+            appearance: none;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            width: 100%;
+            min-height: 48px;
+            padding: 0px 16px;
+            transition: min-height 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, background-color 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-1b8uc0m {
+            display: flex;
+            text-align: start;
+            -webkit-box-flex: 1;
+            flex-grow: 1;
+            margin: 12px 0px;
+            transition: margin 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-ucj3ef {
+            padding-left: 16px;
+            padding-right: 16px;
+            text-align: left;
+            font-size: 22px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+            color: rgb(0, 0, 0);
+            text-transform: uppercase;
+        }
+
+        .css-f8wb7g {
+            display: flex;
+            color: rgba(0, 0, 0, 0.54);
+            transform: rotate(0deg);
+            transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-2ku4ji {
+            border-radius: 50%;
+            height: 35px;
+            width: 35px;
+            background: rgb(242, 197, 59);
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            align-items: center;
+            border: 1px solid rgb(0, 0, 0);
+        }
+
+        .css-q7mezt {
+            user-select: none;
+            width: 1em;
+            height: 1em;
+            display: inline-block;
+            flex-shrink: 0;
+            transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            fill: currentcolor;
+            font-size: 1.5rem;
+        }
+
+        .css-abqyn {
+            height: 0px;
+            overflow: hidden;
+            transition: height 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            visibility: hidden;
+        }
+        .css-9vd5ud {
+            width: 100%;
+        }
+
+        .css-l9xe8y {
+            padding: 8px 16px 16px;
+        }
+
+        .css-1aqp4vg {
+            padding-left: 16px;
+            padding-bottom: 24px;
+            font-size: 18px;
+            font-family: Poppins;
+            color: rgb(82, 82, 82);
+        }
+
+        .css-8875ym {
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        .css-wnfue5 {
+            all: unset;
+        }
+
+        .css-abqyn {
+            height: 0px;
+            overflow: hidden;
+            transition: height 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            visibility: hidden;
+        }
+
+        .css-15830to {
+            display: flex;
+            width: 100%;
+        }
+
+        .css-9vd5ud {
+            width: 100%;
+        }
+
+        .css-l9xe8y {
+            padding: 8px 16px 16px;
+        }
+
+        .css-1aqp4vg {
+            padding-left: 16px;
+            padding-bottom: 24px;
+            font-size: 18px;
+            font-family: Poppins;
+            color: rgb(82, 82, 82);
+        }
+
+        .css-8875ym {
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        .css-3pzm2w {
+            -webkit-box-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            justify-content: center;
+            position: relative;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            background-color: transparent;
+            outline: 0px;
+            border: 0px;
+            margin: 0px;
+            border-radius: 0px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+            appearance: none;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            width: 100%;
+            min-height: 48px;
+            padding: 0px 16px;
+            transition: min-height 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, background-color 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-1b8uc0m {
+            display: flex;
+            text-align: start;
+            -webkit-box-flex: 1;
+            flex-grow: 1;
+            margin: 12px 0px;
+            transition: margin 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-ucj3ef {
+            padding-left: 16px;
+            padding-right: 16px;
+            text-align: left;
+            font-size: 22px;
+            font-weight: 900;
+            font-family: "Sour Gummy";
+            color: rgb(0, 0, 0);
+            text-transform: uppercase;
+        }
+
+        .css-f8wb7g {
+            display: flex;
+            color: rgba(0, 0, 0, 0.54);
+            transform: rotate(0deg);
+            transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+        }
+
+        .css-2ku4ji {
+            border-radius: 50%;
+            height: 35px;
+            width: 35px;
+            background: rgb(242, 197, 59);
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            align-items: center;
+            border: 1px solid rgb(0, 0, 0);
+        }
+
+        .css-q7mezt {
+            user-select: none;
+            width: 1em;
+            height: 1em;
+            display: inline-block;
+            flex-shrink: 0;
+            transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            fill: currentcolor;
+            font-size: 1.5rem;
+        }
+
+        .css-abqyn {
+            height: 0px;
+            overflow: hidden;
+            transition: height 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            visibility: hidden;
+        }
+
+        .css-15830to {
+            display: flex;
+            width: 100%;
+        }
+
+        .css-9vd5ud {
+            width: 100%;
+        }
+
+        .css-1aqp4vg {
+            padding-left: 16px;
+            padding-bottom: 24px;
+            font-size: 18px;
+            font-family: Poppins;
+            color: rgb(82, 82, 82);
+        }
+
+        .css-1tbjdpi {
+            background-image: url(/assets/footbg-BU8FREcb.png);
+            background-size: cover;
+            background-position: center center;
+            height: 100%;
+            padding-top: 80px;
+        }
+
+
+        .css-1cmizrj {
+            width: 100%;
+            margin-left: auto;
+            box-sizing: border-box;
+            margin-right: auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        .css-1serysv {
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+
+        .css-177xvbk {
+            --Grid-columns: 12;
+            --Grid-columnSpacing: 24px;
+            --Grid-rowSpacing: 24px;
+            flex-flow: wrap;
+            min-width: 0px;
+            box-sizing: border-box;
+            display: flex;
+            gap: var(--Grid-rowSpacing) var(--Grid-columnSpacing);
+        }
+
+        .css-c2lpbn {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            -webkit-box-pack: end;
+            justify-content: flex-end;
+        }
+
+        .css-1mb0azi {
+            width: 270px;
+        }
+
+        .css-i3jhjj {
+            margin: 24px 0px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            font-weight: 600;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+        }
+
+        .css-sldn83 {
+            margin: 16px 0px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            font-weight: 600;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+        }
+
+        .css-sldn83 {
+            margin: 16px 0px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            font-weight: 600;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+        }
+
+        .css-sldn83 {
+            margin: 16px 0px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            font-weight: 600;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+        }
+
+        .css-sldn83 {
+            margin: 16px 0px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            font-weight: 600;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+        }
+
+        .css-sldn83 {
+            margin: 16px 0px 0px;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            font-weight: 600;
+            font-family: "Sour Gummy";
+            text-transform: uppercase;
+        }
+
+        .css-11zdfij {
+            margin: 32px 0px 16px;
+            font-weight: 400;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+            font-family: Poppins;
+        }
+
+        .css-1liqh9b {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+            order: 3;
+        }
+
+        .css-8atqhb {
+            width: 100%;
+        }
+
+        .css-pcpvkn {
+            margin: 0px;
+            font-weight: 400;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            font-family: Poppins;
+            font-size: 11px;
+            text-align: center;
+            padding-left: 0px;
+            padding-right: 0px;
+            padding-bottom: 8px;
+        }
+
+        .css-1yctfbf {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+            order: 2;
+            display: flex;
+            -webkit-box-pack: start;
+            justify-content: flex-start;
+            -webkit-box-align: center;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .css-1ov46kg {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .css-cscg1q {
+            display: inline-flex;
+            -webkit-box-align: center;
+            align-items: center;
+            position: relative;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            outline: 0px;
+            margin: 0px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+            appearance: none;
+            text-decoration: none;
+            font-family: Roboto, Helvetica, Arial, sans-serif;
+            font-weight: 500;
+            font-size: 0.875rem;
+            line-height: 1.75;
+            letter-spacing: 0.02857em;
+            transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            --variant-textColor: #1976d2;
+            --variant-outlinedColor: #1976d2;
+            --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+            --variant-containedColor: #fff;
+            --variant-containedBg: #1976d2;
+            background-color: rgb(0, 0, 0);
+            border: 1px solid rgb(255, 255, 255);
+            color: rgb(251, 192, 45);
+            border-radius: 10px;
+            padding: 10px 20px;
+            -webkit-box-pack: start;
+            justify-content: flex-start;
+            min-width: 250px;
+            box-shadow: rgba(0, 0, 0, 0.5) 0px 0px 5px;
+            text-transform: none;
+        }
+
+        .css-1s63ceu {
+            display: inherit;
+            margin-right: 8px;
+            margin-left: -4px;
+        }
+
+        .css-1s63ceu > :nth-of-type(1) {
+            font-size: 20px;
+        }
+
+        .css-q7mezt {
+            user-select: none;
+            width: 1em;
+            height: 1em;
+            display: inline-block;
+            flex-shrink: 0;
+            transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            fill: currentcolor;
+            font-size: 1.5rem;
+        }
+
+        .css-1acjh5i {
+            margin: 0px;
+            font-family: Roboto, Helvetica, Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            font-weight: 700;
+        }
+
+        .css-cscg1q {
+            display: inline-flex;
+            -webkit-box-align: center;
+            align-items: center;
+            position: relative;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            outline: 0px;
+            margin: 0px;
+            cursor: pointer;
+            user-select: none;
+            vertical-align: middle;
+            appearance: none;
+            text-decoration: none;
+            font-family: Roboto, Helvetica, Arial, sans-serif;
+            font-weight: 500;
+            font-size: 0.875rem;
+            line-height: 1.75;
+            letter-spacing: 0.02857em;
+            transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            --variant-textColor: #1976d2;
+            --variant-outlinedColor: #1976d2;
+            --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+            --variant-containedColor: #fff;
+            --variant-containedBg: #1976d2;
+            background-color: rgb(0, 0, 0);
+            border: 1px solid rgb(255, 255, 255);
+            color: rgb(251, 192, 45);
+            border-radius: 10px;
+            padding: 10px 20px;
+            -webkit-box-pack: start;
+            justify-content: flex-start;
+            min-width: 250px;
+            box-shadow: rgba(0, 0, 0, 0.5) 0px 0px 5px;
+            text-transform: none;
+        }
+
+        .css-1s63ceu {
+            display: inherit;
+            margin-right: 8px;
+            margin-left: -4px;
+        }
+
+        .css-q7mezt {
+            user-select: none;
+            width: 1em;
+            height: 1em;
+            display: inline-block;
+            flex-shrink: 0;
+            transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+            fill: currentcolor;
+            font-size: 1.5rem;
+        }
+
+        .css-1acjh5i {
+            margin: 0px;
+            font-family: Roboto, Helvetica, Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.5;
+            letter-spacing: 0.00938em;
+            font-weight: 700;
+        }
+
+        .gt_container--hich1m .gt_switcher {
+            font-family: Arial;
+            font-size: 12pt;
+            text-align: left;
+            cursor: pointer;
+            overflow: hidden;
+            width: 173px;
+            line-height: 0;
+        }
+
+        .gt_container--hich1m .gt_switcher .gt_option {
+            position: relative;
+            z-index: 9998;
+            border-left: 1px solid #161616;
+            border-right: 1px solid #161616;
+            border-top: 1px solid #161616;
+            background-color: #474747;
+            display: none;
+            width: 171px;
+            max-height: 198px;
+            height: 0;
+            box-sizing: content-box;
+            overflow-y: auto;
+            overflow-x: hidden;
+            transition: height 0.5s ease-in-out;
+        }
+
+        .gt_container--hich1m .gt_switcher .gt_option a {
+            color: #eaeaea;
+            padding: 3px 5px;
+        }
+
+        .gt_container--hich1m .gt_switcher a img {
+            width: 24px;
+            height: 24px;
+            vertical-align: middle;
+            display: inline;
+            border: 0;
+            padding: 0;
+            margin: 0;
+            opacity: 0.8;
+        }
+
+        .gt_container--hich1m .gt_switcher .gt_selected {
+            background: #303030 linear-gradient(180deg, #474747 0%, #303030 70%);
+            position: relative;
+            z-index: 9999;
+        }
+
+        .css-1w3ban1 > * {
+            --Grid-parent-rowSpacing: 40px;
+        }
+
+        .css-1w3ban1 > * {
+            --Grid-parent-columns: 12;
+        }
+
+        .css-tnatjl {
+            -webkit-box-flex: 0;
+            flex-grow: 0;
+            flex-basis: auto;
+            width: calc(100%* 12 / var(--Grid-parent-columns) -(var(--Grid-parent-columns) - 12)*(var(--Grid-parent-columnSpacing) / var(--Grid-parent-columns)));
+            min-width: 0px;
+            box-sizing: border-box;
+        }
+
+        .css-6a9pc {
+            position: fixed;
+            display: flex;
+            -webkit-box-align: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            justify-content: center;
+            inset: 0px;
+            background-color: rgba(0, 0, 0, 0.5);
+            -webkit-tap-highlight-color: transparent;
+            z-index: 220000000;
+        }
+
+        .css-1t729zf {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(5, 4, 1, 0.6), rgba(5, 4, 1, 0.7));
+            backdrop-filter: blur(20px);
+            display: flex;
+            -webkit-box-pack: center;
+            justify-content: center;
+            -webkit-box-align: center;
+            align-items: center;
+        }
+
+        @media (min-width: 0px) {
+       
+                .css-1imwoz3 {
+                    width: 160px;
+                }
+            }
+
+            .css-1fs1s36 {
+                border: 2px solid rgb(0, 0, 0);
+                border-radius: 20px;
+                background-color: rgb(255, 255, 255);
+                width: 80%;
+                margin: auto;
+                box-shadow: rgb(0, 0, 0) 2px 5px;
+            }
+
+            .css-19kzrtu {
+                padding: 24px;
+            }
+
+            .css-1bxn3du {
+                display: flex;
+                flex-direction: row;
+                gap: 16px;
+                margin-top: 24px;
+            }
+
+            .css-1vbfw84 {
+                display: inline-flex;
+                flex-direction: column;
+                position: relative;
+                min-width: 0px;
+                padding: 0px;
+                margin: 0px;
+                border: 0px;
+                vertical-align: top;
+                width: 100%;
+            }
+
+            .css-1kmkvia {
+                font-family: Roboto, Helvetica, Arial, sans-serif;
+                font-weight: 400;
+                font-size: 1rem;
+                line-height: 1.4375em;
+                letter-spacing: 0.00938em;
+                color: rgba(0, 0, 0, 0.87);
+                box-sizing: border-box;
+                cursor: text;
+                display: inline-flex;
+                -webkit-box-align: center;
+                align-items: center;
+                width: 100%;
+                position: relative;
+                border-radius: 4px;
+                padding-right: 14px;
+            }
+
+            .css-qwdxx6 {
+                font: inherit;
+                letter-spacing: inherit;
+                color: currentcolor;
+                border: 0px;
+                box-sizing: content-box;
+                background: none;
+                height: 1.4375em;
+                margin: 0px;
+                -webkit-tap-highlight-color: transparent;
+                display: block;
+                min-width: 0px;
+                width: 100%;
+                animation-name: mui-auto-fill-cancel;
+                animation-duration: 10ms;
+                padding: 16.5px 0px 16.5px 14px;
+            }
+
+            .css-1dnaxzp {
+                display: flex;
+                -webkit-box-align: center;
+                align-items: center;
+                gap: 5px;
+            }
+
+            .css-iyey26 {
+                display: inline-flex;
+                -webkit-box-align: center;
+                align-items: center;
+                -webkit-box-pack: center;
+                justify-content: center;
+                position: relative;
+                box-sizing: border-box;
+                -webkit-tap-highlight-color: transparent;
+                outline: 0px;
+                margin: 0px;
+                cursor: pointer;
+                user-select: none;
+                vertical-align: middle;
+                appearance: none;
+                text-decoration: none;
+                font-family: Roboto, Helvetica, Arial, sans-serif;
+                font-weight: 500;
+                font-size: 0.875rem;
+                line-height: 1.75;
+                letter-spacing: 0.02857em;
+                text-transform: uppercase;
+                min-width: 64px;
+                border: 0px;
+                border-radius: 4px;
+                transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+                padding: 6px 8px;
+                color: var(--variant-textColor);
+                background-color: var(--variant-textBg);
+                --variant-textColor: #1976d2;
+                --variant-outlinedColor: #1976d2;
+                --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+                --variant-containedColor: #fff;
+                --variant-containedBg: #1976d2;
+            }
+
+            .css-12mgemd {
+                width: 25px;
+            }
+
+            .css-5v2ak0 {
+                text-align: left;
+                position: absolute;
+                inset: -5px 0px 0px;
+                margin: 0px;
+                padding: 0px 8px;
+                pointer-events: none;
+                border-radius: inherit;
+                border-style: solid;
+                border-width: 1px;
+                overflow: hidden;
+                min-width: 0%;
+                border-color: rgba(0, 0, 0, 0.23);}
+
+                .css-w4cd9x {
+                    float: unset;
+                    width: auto;
+                    overflow: hidden;
+                    padding: 0px;
+                    line-height: 11px;
+                    transition: width 150ms cubic-bezier(0, 0, 0.2, 1) 0ms;
+                }
+
+                .css-nsz4p1 {
+                    display: inline-flex;
+                    flex-direction: column;
+                    position: relative;
+                    min-width: 0px;
+                    padding: 0px;
+                    margin: 0px;
+                    border: 0px;
+                    vertical-align: top;
+                    width: 100%;
+                }
+
+                .css-1kmkvia {
+                    font-family: Roboto, Helvetica, Arial, sans-serif;
+                    font-weight: 400;
+                    font-size: 1rem;
+                    line-height: 1.4375em;
+                    letter-spacing: 0.00938em;
+                    color: rgba(0, 0, 0, 0.87);
+                    box-sizing: border-box;
+                    cursor: text;
+                    display: inline-flex;
+                    -webkit-box-align: center;
+                    align-items: center;
+                    width: 100%;
+                    position: relative;
+                    border-radius: 4px;
+                    padding-right: 14px;
+                }
+
+                .css-qwdxx6 {
+                    font: inherit;
+                    letter-spacing: inherit;
+                    color: currentcolor;
+                    border: 0px;
+                    box-sizing: content-box;
+                    background: none;
+                    height: 1.4375em;
+                    margin: 0px;
+                    -webkit-tap-highlight-color: transparent;
+                    display: block;
+                    min-width: 0px;
+                    width: 100%;
+                    animation-name: mui-auto-fill-cancel;
+                    animation-duration: 10ms;
+                    padding: 16.5px 0px 16.5px 14px;
+                }
+
+                .css-34k09d {
+                    width: 30px;
+                }
+
+                .css-5v2ak0 {
+                    text-align: left;
+                    position: absolute;
+                    inset: -5px 0px 0px;
+                    margin: 0px;
+                    padding: 0px 8px;
+                    pointer-events: none;
+                    border-radius: inherit;
+                    border-style: solid;
+                    border-width: 1px;
+                    overflow: hidden;
+                    min-width: 0%;
+                    border-color: rgba(0, 0, 0, 0.23);
+                }
+
+                .css-w4cd9x {
+                    float: unset;
+                    width: auto;
+                    overflow: hidden;
+                    padding: 0px;
+                    line-height: 11px;
+                    transition: width 150ms }
+
+                    .css-1gs3kn1 {
+                        display: inline-flex;
+                        -webkit-box-align: center;
+                        align-items: center;
+                        -webkit-box-pack: center;
+                        justify-content: center;
+                        position: relative;
+                        box-sizing: border-box;
+                        -webkit-tap-highlight-color: transparent;
+                        outline: 0px;
+                        margin: 24px 0px 0px;
+                        cursor: pointer;
+                        user-select: none;
+                        vertical-align: middle;
+                        appearance: none;
+                        text-decoration: none;
+                        line-height: 1.75;
+                        letter-spacing: 0.02857em;
+                        text-transform: uppercase;
+                        min-width: 64px;
+                        transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+                        padding: 6px 8px;
+                        --variant-textColor: #1976d2;
+                        --variant-outlinedColor: #1976d2;
+                        --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+                        --variant-containedColor: #fff;
+                        --variant-containedBg: #1976d2;
+                        color: rgb(0, 0, 0);
+                        background: rgb(248, 113, 19);
+                        box-shadow: rgba(0, 0, 0, 0.25) 0px -4px 0px inset, rgb(0, 0, 0) 0px 3px 0px;
+                        height: 58px;
+                        font-size: 22px;
+                        font-family: "Sour Gummy";
+                        font-weight: 700;
+                        border-radius: 10px;
+                        width: 100%;
+                        border: 2px solid rgb(0, 0, 0);
+                    }
+                    .css-angmwx {
+                        display: flex;
+                        -webkit-box-pack: justify;
+                        justify-content: space-between;
+                        margin-top: 16px;
+                        gap: 16px;
+                    }
+
+                    .css-1s5r0i6 {
+                        display: inline-flex;
+                        -webkit-box-align: center;
+                        align-items: center;
+                        -webkit-box-pack: center;
+                        justify-content: center;
+                        position: relative;
+                        box-sizing: border-box;
+                        -webkit-tap-highlight-color: transparent;
+                        outline: 0px;
+                        margin: 0px;
+                        cursor: pointer;
+                        user-select: none;
+                        vertical-align: middle;
+                        appearance: none;
+                        text-decoration: none;
+                        line-height: 1.75;
+                        letter-spacing: 0.02857em;
+                        text-transform: uppercase;
+                        min-width: 64px;
+                        transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+                        padding: 6px 8px;
+                        --variant-textColor: #1976d2;
+                        --variant-outlinedColor: #1976d2;
+                        --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+                        --variant-containedColor: #fff;
+                        --variant-containedBg: #1976d2;
+                        color: rgb(0, 0, 0);
+                        background: rgb(171, 231, 192);
+                        height: 50px;
+                        font-size: 18px;
+                        font-family: Poppins;
+                        font-weight: 700;
+                        border-radius: 10px;
+                        width: 100%;
+                        border: 2px solid rgb(0, 0, 0);
+                    }
+
+                    .css-sfbz5p {
+                        display: inline-flex;
+                        -webkit-box-align: center;
+                        align-items: center;
+                        -webkit-box-pack: center;
+                        justify-content: center;
+                        position: relative;
+                        box-sizing: border-box;
+                        -webkit-tap-highlight-color: transparent;
+                        outline: 0px;
+                        margin: 0px;
+                        cursor: pointer;
+                        user-select: none;
+                        vertical-align: middle;
+                        appearance: none;
+                        text-decoration: none;
+                        line-height: 1.75;
+                        letter-spacing: 0.02857em;
+                        text-transform: uppercase;
+                        min-width: 64px;
+                        transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+                        padding: 6px 8px;
+                        --variant-textColor: #1976d2;
+                        --variant-outlinedColor: #1976d2;
+                        --variant-outlinedBorder: rgba(25, 118, 210, 0.5);
+                        --variant-containedColor: #fff;
+                        --variant-containedBg: #1976d2;
+                        color: rgb(0, 0, 0);
+                        background: rgb(246, 158, 150);
+                        height: 50px;
+                        font-size: 18px;
+                        font-family: Poppins;
+                        font-weight: 700;
+                        border-radius: 10px;
+                        width: 100%;
+                        border: 2px solid rgb(0, 0, 0);
+                    }
+
+                    .css-1ifdr7f {
+                        margin-top: 40px;
+                        width: 100%;
+                    }
+
+                    .css-1pwo582 {
+                        margin: 0px;
+                        line-height: 1.5;
+                        letter-spacing: 0.00938em;
+                        color: rgb(0, 0, 0);
+                        font-family: "Sour Gummy";
+                        font-weight: 900;
+                        font-size: 32px;
+                        text-align: center;
+                        text-transform: uppercase;
+                    }
+
+                    .css-eycn4g {
+                        padding-top: 16px;
+                        padding-bottom: 16px;
+                        background: rgb(0, 0, 0);
+                    }
