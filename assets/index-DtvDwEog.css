@@ -251,7 +251,7 @@ body {
 }
 
 .css-1c21jrc {
-    padding-bottom: 0px;
+    padding-bottom: 60px;
     padding-left: 0px;
     padding-right: 0px;
 }
@@ -431,8 +431,13 @@ box-sizing: border-box;
     border-radius: 20px;
     background-color: rgb(255, 255, 255);
     width: 100%;
-    margin: auto;
+    max-width: 460px;
+    margin: 0 auto;
     box-shadow: rgb(0, 0, 0) 2px 5px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 20px;
 }
 
 .css-19midj6 {
@@ -455,6 +460,8 @@ box-sizing: border-box;
     justify-content: space-between;
     -webkit-box-align: center;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 .css-780gva {
@@ -471,7 +478,8 @@ box-sizing: border-box;
     border: 1px solid rgb(0, 0, 0);
     border-radius: 12px;
     padding: 5px 12px;
-    width: 100px;
+    min-width: 100px;
+    width: max-content;
     display: flex;
     -webkit-box-pack: center;
     justify-content: center;
@@ -3523,3 +3531,105 @@ box-sizing: border-box;
                         padding-bottom: 16px;
                         background: rgb(0, 0, 0);
                     }
+
+.css-ifd0ed {
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    position: relative;
+    box-sizing: border-box;
+    margin: 0px;
+    cursor: pointer;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 6px 8px;
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+    height: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 10px;
+    width: 100%;
+    border: 2px solid rgb(0, 0, 0);
+}
+.css-1gs3kn1 {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* GLOBAL UI RESPONSIVENESS PATCHES */
+
+/* Prevent horizontal scroll overflow */
+body {
+    overflow-x: hidden;
+}
+
+/* 1. Navbar scaling on mobile */
+@media (max-width: 600px) {
+    .css-1mb0azi {
+        width: 160px !important;
+        max-width: 100%;
+    }
+    .css-1hz2nbz {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+}
+
+/* 2. Dynamic Typography Scaling using clamp() */
+.css-m1nuao {
+    font-size: clamp(24px, 5vw, 42px) !important;
+    line-height: 1.2 !important;
+}
+
+.css-o7lx85 {
+    font-size: clamp(16px, 3vw, 24px) !important;
+    line-height: 1.4 !important;
+}
+
+.css-gcvoc9 { 
+    font-size: clamp(28px, 6vw, 45px) !important;
+    text-align: center;
+}
+
+/* 3. Hero buttons flexible wrapping */
+.css-1ivcgm {
+    flex-wrap: wrap !important;
+}
+@media (max-width: 600px) {
+    .css-1ivcgm > a {
+        width: 100% !important;
+        max-width: 250px;
+    }
+}
+
+/* 4. Fine-tuning mobile padding gaps */
+@media (max-width: 600px) {
+    .css-1w3ban1 {
+        margin-top: 20px !important;
+        gap: 20px !important;
+    }
+    .css-19midj6 {
+        padding: 12px !important;
+    }
+    .css-1luc4sw {
+        gap: 15px !important;
+    }
+    .css-1b47j8z {
+        max-width: 100% !important;
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+        width: calc(100% - 20px) !important;
+    }
+}
+
+/* 5. Graceful image collapse on small screens */
+@media (max-width: 600px) {
+    .css-1ifdr7f {
+        margin-top: 80px !important;
+        max-width: 100%;
+    }
+}
